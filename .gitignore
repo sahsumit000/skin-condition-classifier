@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.DS_Store
+data/
+data_small/
+raw/
+ham_images/
+HAM10000_metadata*
+models/

@@ -1,0 +1,2 @@
+Skin image,Model scores,timestamp
+.gradio/flagged/Skin image/d888999dd46f35a8606d/image.png,"{""label"": ""melanocytic nevi"", ""confidences"": [{""label"": ""melanocytic nevi"", ""confidence"": 0.21452277898788452}, {""label"": ""vascular lesions"", ""confidence"": 0.16600783169269562}, {""label"": ""melanoma"", ""confidence"": 0.16174377501010895}]}",2026-12-17 11:49:27.595969
