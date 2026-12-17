@@ -43,3 +43,19 @@ A GPU is strongly recommended. The first run downloads pretrained weights.
 - With your own images, keep photos of the same person in one split, or scores will be inflated.
   `prepare_data.py` groups by lesion only for HAM10000.
 # skin-condition-classifier
+
+## Quick run with DermaMNIST (small subset)
+    pip install medmnist
+    python get_small_data.py
+    python train.py --epochs 5 --head-epochs 2
+    python evaluate.py
+    python app.py
+
+## Results (small run: 64 px images, up to 100 per class)
+| Metric | Score |
+|---|---|
+| Test accuracy | 0.53 |
+| Balanced accuracy | 0.56 |
+| Macro F1 | 0.51 |
+
+These scores are too low for any medical use.
